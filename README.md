@@ -6,6 +6,11 @@ Segundo parcial. Simulacro de incendio jugable en primera persona dentro de la F
 - Escena principal: `Assets/Scenes/Escenario.unity`.
 - Ejecutable para Windows: `Builds/Windows/SimulacroFICCT.exe` (la carpeta `Builds/` no se sube al repositorio; se entrega aparte).
 
+## Video
+
+- [Partida ganada](Videos/Simulacro_FICCT_ganar.mp4) (1:50): pulsador de alarma, extintor, puerta antihumo, rescate de la estudiante, la docente herida y el docente del Aula 221, salida de emergencia y llegada al patio. **Simulacro exitoso**, 120 puntos.
+- [Partida perdida](Videos/Simulacro_FICCT_perder.mp4) (1:29): sin activar la alarma, sube por el Decano e intenta apagar un fuego grande; el fuego lo alcanza. **Simulacro fallido**.
+
 ## Controles
 
 | Tecla | Acción |

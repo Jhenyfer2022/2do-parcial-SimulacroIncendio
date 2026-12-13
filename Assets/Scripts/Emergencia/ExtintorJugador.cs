@@ -17,6 +17,8 @@ public class ExtintorJugador : MonoBehaviour
     float siguienteAviso;
 
     public bool Recogido => recogido;
+    // Permite usar el extintor sin ratón (piloto automático que graba los videos de demostración).
+    public bool UsoAutomatico { get; set; }
     public string TextoInteraccion => recogido ? "Extintor recogido" : "Recoger extintor (E)";
 
     void Awake()
@@ -68,7 +70,7 @@ public class ExtintorJugador : MonoBehaviour
             Soltar();
             return;
         }
-        bool usar = Mouse.current != null && Mouse.current.leftButton.isPressed && carga > 0f;
+        bool usar = (UsoAutomatico || (Mouse.current != null && Mouse.current.leftButton.isPressed)) && carga > 0f;
         if (espuma != null)
         {
             if (usar && !espuma.isPlaying) espuma.Play();
